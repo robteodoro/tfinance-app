@@ -1,0 +1,470 @@
+{
+ "dataBase": "2026-12-14",
+ "atualizadoEm": "2026-12-15T20:35",
+ "titulos": [
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2030-12-15",
+   "taxaCompra": 7.02,
+   "taxaVenda": 7.14,
+   "precoCompra": 3350.33,
+   "precoVenda": 3421.57
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2031-12-15",
+   "taxaCompra": 7.17,
+   "taxaVenda": 7.29,
+   "precoCompra": 4042.62,
+   "precoVenda": 4030.27
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2032-12-15",
+   "taxaCompra": 7.36,
+   "taxaVenda": 7.48,
+   "precoCompra": 3751.19,
+   "precoVenda": 3735.59
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2033-12-15",
+   "taxaCompra": 7.45,
+   "taxaVenda": 7.57,
+   "precoCompra": 3482.77,
+   "precoVenda": 3464.44
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2034-12-15",
+   "taxaCompra": 7.49,
+   "taxaVenda": 7.61,
+   "precoCompra": 3235.65,
+   "precoVenda": 3215.05
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2035-12-15",
+   "taxaCompra": 7.51,
+   "taxaVenda": 7.63,
+   "precoCompra": 3007.54,
+   "precoVenda": 2985.08
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2036-12-15",
+   "taxaCompra": 7.49,
+   "taxaVenda": 7.61,
+   "precoCompra": 2802.33,
+   "precoVenda": 2778.31
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2037-12-15",
+   "taxaCompra": 7.44,
+   "taxaVenda": 7.56,
+   "precoCompra": 2618.37,
+   "precoVenda": 2593.04
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2038-12-15",
+   "taxaCompra": 7.39,
+   "taxaVenda": 7.51,
+   "precoCompra": 2449.18,
+   "precoVenda": 2422.79
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2039-12-15",
+   "taxaCompra": 7.33,
+   "taxaVenda": 7.45,
+   "precoCompra": 2295.2,
+   "precoVenda": 2267.95
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2040-12-15",
+   "taxaCompra": 7.27,
+   "taxaVenda": 7.39,
+   "precoCompra": 2152.82,
+   "precoVenda": 2124.88
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2041-12-15",
+   "taxaCompra": 7.22,
+   "taxaVenda": 7.34,
+   "precoCompra": 2019.14,
+   "precoVenda": 1990.7
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2042-12-15",
+   "taxaCompra": 7.18,
+   "taxaVenda": 7.3,
+   "precoCompra": 1893.18,
+   "precoVenda": 1864.44
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2043-12-15",
+   "taxaCompra": 7.16,
+   "taxaVenda": 7.28,
+   "precoCompra": 1771.52,
+   "precoVenda": 1742.67
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2044-12-15",
+   "taxaCompra": 7.14,
+   "taxaVenda": 7.26,
+   "precoCompra": 1658.41,
+   "precoVenda": 1629.58
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2045-12-15",
+   "taxaCompra": 7.14,
+   "taxaVenda": 7.26,
+   "precoCompra": 1548.5,
+   "precoVenda": 1519.89
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2046-12-15",
+   "taxaCompra": 7.13,
+   "taxaVenda": 7.25,
+   "precoCompra": 1448.3,
+   "precoVenda": 1419.96
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2047-12-15",
+   "taxaCompra": 7.13,
+   "taxaVenda": 7.25,
+   "precoCompra": 1352.64,
+   "precoVenda": 1324.7
+  },
+  {
+   "tipo": "Tesouro Educa+",
+   "vencimento": "2048-12-15",
+   "taxaCompra": 7.13,
+   "taxaVenda": 7.25,
+   "precoCompra": 1263.3,
+   "precoVenda": 1235.83
+  },
+  {
+   "tipo": "Tesouro IGPM+ com Juros Semestrais",
+   "vencimento": "2031-01-01",
+   "taxaCompra": 7.61,
+   "taxaVenda": 7.73,
+   "precoCompra": 8251.95,
+   "precoVenda": 8217.6
+  },
+  {
+   "tipo": "Tesouro IPCA+",
+   "vencimento": "2029-05-15",
+   "taxaCompra": 7.14,
+   "taxaVenda": 7.26,
+   "precoCompra": 4062.57,
+   "precoVenda": 4050.11
+  },
+  {
+   "tipo": "Tesouro IPCA+",
+   "vencimento": "2032-08-15",
+   "taxaCompra": 7.54,
+   "taxaVenda": 7.66,
+   "precoCompra": 3180.22,
+   "precoVenda": 3158.99
+  },
+  {
+   "tipo": "Tesouro IPCA+",
+   "vencimento": "2035-05-15",
+   "taxaCompra": 7.49,
+   "taxaVenda": 7.61,
+   "precoCompra": 2619.41,
+   "precoVenda": 2594.04
+  },
+  {
+   "tipo": "Tesouro IPCA+",
+   "vencimento": "2040-08-15",
+   "taxaCompra": 7.16,
+   "taxaVenda": 7.28,
+   "precoCompra": 1871.41,
+   "precoVenda": 1842.42
+  },
+  {
+   "tipo": "Tesouro IPCA+",
+   "vencimento": "2045-05-15",
+   "taxaCompra": 7.12,
+   "taxaVenda": 7.24,
+   "precoCompra": 1360.41,
+   "precoVenda": 1332.29
+  },
+  {
+   "tipo": "Tesouro IPCA+",
+   "vencimento": "2050-08-15",
+   "taxaCompra": 7.15,
+   "taxaVenda": 7.27,
+   "precoCompra": 943.93,
+   "precoVenda": 919.04
+  },
+  {
+   "tipo": "Tesouro IPCA+ com Juros Semestrais",
+   "vencimento": "2030-08-15",
+   "taxaCompra": 7.33,
+   "taxaVenda": 7.45,
+   "precoCompra": 4697.57,
+   "precoVenda": 4678.65
+  },
+  {
+   "tipo": "Tesouro IPCA+ com Juros Semestrais",
+   "vencimento": "2032-08-15",
+   "taxaCompra": 7.49,
+   "taxaVenda": 7.61,
+   "precoCompra": 4577.72,
+   "precoVenda": 4551.71
+  },
+  {
+   "tipo": "Tesouro IPCA+ com Juros Semestrais",
+   "vencimento": "2035-05-15",
+   "taxaCompra": 7.46,
+   "taxaVenda": 7.58,
+   "precoCompra": 4408.45,
+   "precoVenda": 4374.42
+  },
+  {
+   "tipo": "Tesouro IPCA+ com Juros Semestrais",
+   "vencimento": "2037-05-15",
+   "taxaCompra": 7.35,
+   "taxaVenda": 7.47,
+   "precoCompra": 4376.85,
+   "precoVenda": 4337.69
+  },
+  {
+   "tipo": "Tesouro IPCA+ com Juros Semestrais",
+   "vencimento": "2040-08-15",
+   "taxaCompra": 7.22,
+   "taxaVenda": 7.34,
+   "precoCompra": 4409.92,
+   "precoVenda": 4363.76
+  },
+  {
+   "tipo": "Tesouro IPCA+ com Juros Semestrais",
+   "vencimento": "2045-05-15",
+   "taxaCompra": 7.19,
+   "taxaVenda": 7.31,
+   "precoCompra": 4269.94,
+   "precoVenda": 4216.77
+  },
+  {
+   "tipo": "Tesouro IPCA+ com Juros Semestrais",
+   "vencimento": "2050-08-15",
+   "taxaCompra": 7.2,
+   "taxaVenda": 7.32,
+   "precoCompra": 4270.49,
+   "precoVenda": 4212.37
+  },
+  {
+   "tipo": "Tesouro IPCA+ com Juros Semestrais",
+   "vencimento": "2055-05-15",
+   "taxaCompra": 7.18,
+   "taxaVenda": 7.3,
+   "precoCompra": 4169.27,
+   "precoVenda": 4107.99
+  },
+  {
+   "tipo": "Tesouro IPCA+ com Juros Semestrais",
+   "vencimento": "2060-08-15",
+   "taxaCompra": 7.2,
+   "taxaVenda": 7.32,
+   "precoCompra": 4196.15,
+   "precoVenda": 4132.96
+  },
+  {
+   "tipo": "Tesouro Prefixado",
+   "vencimento": "2027-01-01",
+   "taxaCompra": 13.54,
+   "taxaVenda": 13.66,
+   "precoCompra": 993.97,
+   "precoVenda": 993.41
+  },
+  {
+   "tipo": "Tesouro Prefixado",
+   "vencimento": "2028-01-01",
+   "taxaCompra": 13.67,
+   "taxaVenda": 13.79,
+   "precoCompra": 874.83,
+   "precoVenda": 873.42
+  },
+  {
+   "tipo": "Tesouro Prefixado",
+   "vencimento": "2029-01-01",
+   "taxaCompra": 13.83,
+   "taxaVenda": 13.95,
+   "precoCompra": 768.99,
+   "precoVenda": 766.95
+  },
+  {
+   "tipo": "Tesouro Prefixado",
+   "vencimento": "2031-01-01",
+   "taxaCompra": 14.19,
+   "taxaVenda": 14.31,
+   "precoCompra": 586.91,
+   "precoVenda": 584.13
+  },
+  {
+   "tipo": "Tesouro Prefixado",
+   "vencimento": "2032-01-01",
+   "taxaCompra": 14.32,
+   "taxaVenda": 14.44,
+   "precoCompra": 511.05,
+   "precoVenda": 508.09
+  },
+  {
+   "tipo": "Tesouro Prefixado com Juros Semestrais",
+   "vencimento": "2027-01-01",
+   "taxaCompra": 13.63,
+   "taxaVenda": 13.75,
+   "precoCompra": 1042.44,
+   "precoVenda": 1041.86
+  },
+  {
+   "tipo": "Tesouro Prefixado com Juros Semestrais",
+   "vencimento": "2029-01-01",
+   "taxaCompra": 13.71,
+   "taxaVenda": 13.83,
+   "precoCompra": 985.08,
+   "precoVenda": 982.71
+  },
+  {
+   "tipo": "Tesouro Prefixado com Juros Semestrais",
+   "vencimento": "2031-01-01",
+   "taxaCompra": 14.18,
+   "taxaVenda": 14.3,
+   "precoCompra": 927.68,
+   "precoVenda": 924.08
+  },
+  {
+   "tipo": "Tesouro Prefixado com Juros Semestrais",
+   "vencimento": "2033-01-01",
+   "taxaCompra": 14.39,
+   "taxaVenda": 14.51,
+   "precoCompra": 881.37,
+   "precoVenda": 876.92
+  },
+  {
+   "tipo": "Tesouro Prefixado com Juros Semestrais",
+   "vencimento": "2035-01-01",
+   "taxaCompra": 14.47,
+   "taxaVenda": 14.59,
+   "precoCompra": 848.03,
+   "precoVenda": 843.02
+  },
+  {
+   "tipo": "Tesouro Prefixado com Juros Semestrais",
+   "vencimento": "2037-01-01",
+   "taxaCompra": 14.44,
+   "taxaVenda": 14.56,
+   "precoCompra": 825.39,
+   "precoVenda": 819.98
+  },
+  {
+   "tipo": "Tesouro Renda+ Aposentadoria Extra",
+   "vencimento": "2049-12-15",
+   "taxaCompra": 7.26,
+   "taxaVenda": 7.38,
+   "precoCompra": 2091.3,
+   "precoVenda": 2065.58
+  },
+  {
+   "tipo": "Tesouro Renda+ Aposentadoria Extra",
+   "vencimento": "2054-12-15",
+   "taxaCompra": 7.19,
+   "taxaVenda": 7.31,
+   "precoCompra": 1491.41,
+   "precoVenda": 1464.87
+  },
+  {
+   "tipo": "Tesouro Renda+ Aposentadoria Extra",
+   "vencimento": "2059-12-15",
+   "taxaCompra": 7.14,
+   "taxaVenda": 7.26,
+   "precoCompra": 1066.37,
+   "precoVenda": 1041.55
+  },
+  {
+   "tipo": "Tesouro Renda+ Aposentadoria Extra",
+   "vencimento": "2064-12-15",
+   "taxaCompra": 7.14,
+   "taxaVenda": 7.26,
+   "precoCompra": 757.04,
+   "precoVenda": 735.32
+  },
+  {
+   "tipo": "Tesouro Renda+ Aposentadoria Extra",
+   "vencimento": "2069-12-15",
+   "taxaCompra": 7.15,
+   "taxaVenda": 7.27,
+   "precoCompra": 535.83,
+   "precoVenda": 517.57
+  },
+  {
+   "tipo": "Tesouro Renda+ Aposentadoria Extra",
+   "vencimento": "2074-12-15",
+   "taxaCompra": 7.16,
+   "taxaVenda": 7.28,
+   "precoCompra": 378.89,
+   "precoVenda": 363.96
+  },
+  {
+   "tipo": "Tesouro Renda+ Aposentadoria Extra",
+   "vencimento": "2079-12-15",
+   "taxaCompra": 7.18,
+   "taxaVenda": 7.3,
+   "precoCompra": 266.65,
+   "precoVenda": 254.72
+  },
+  {
+   "tipo": "Tesouro Renda+ Aposentadoria Extra",
+   "vencimento": "2084-12-15",
+   "taxaCompra": 7.18,
+   "taxaVenda": 7.3,
+   "precoCompra": 188.92,
+   "precoVenda": 179.47
+  },
+  {
+   "tipo": "Tesouro Selic",
+   "vencimento": "2027-03-01",
+   "taxaCompra": 0.06,
+   "taxaVenda": 0.07,
+   "precoCompra": 20508.72,
+   "precoVenda": 20497.79
+  },
+  {
+   "tipo": "Tesouro Selic",
+   "vencimento": "2028-03-01",
+   "taxaCompra": 0.04,
+   "taxaVenda": 0.05,
+   "precoCompra": 20500.36,
+   "precoVenda": 20487.38
+  },
+  {
+   "tipo": "Tesouro Selic",
+   "vencimento": "2029-03-01",
+   "taxaCompra": 0.05,
+   "taxaVenda": 0.06,
+   "precoCompra": 20487.52,
+   "precoVenda": 20472.51
+  },
+  {
+   "tipo": "Tesouro Selic",
+   "vencimento": "2031-03-01",
+   "taxaCompra": 0.11,
+   "taxaVenda": 0.12,
+   "precoCompra": 20417.59,
+   "precoVenda": 20398.55
+  }
+ ]
+}
